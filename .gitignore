@@ -1,0 +1,9 @@
+.env
+node_modules/
+dist/
+output/
+compositions/
+*.mp4
+*.webm
+*.mov
+*.png
